@@ -12,6 +12,7 @@ from .strides import (
     segment_strides,
     stride_summary,
 )
+from .features import FEATURE_NAMES, N_FEATURES, build_feature_frame, build_features, feature_names
 
 __version__ = "0.1.0"
 
@@ -30,4 +31,9 @@ __all__ = [
     "stride_summary",
     "SIGNAL_COLS",
     "COLUMN_NAMES",
+    "FEATURE_NAMES",
+    "N_FEATURES",
+    "build_feature_frame",
+    "build_features",
+    "feature_names",
 ]
