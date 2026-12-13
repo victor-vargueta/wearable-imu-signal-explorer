@@ -1,0 +1,13 @@
+true,lying,sitting,standing,walking,running,cycling,nordic walking,ascending stairs,descending stairs,vacuum cleaning,ironing,rope jumping
+lying,726,1,11,0,0,0,0,0,0,7,5,0
+sitting,11,594,56,0,0,0,0,0,1,17,31,0
+standing,0,56,603,0,0,0,0,0,0,5,35,0
+walking,0,1,6,819,0,1,2,5,2,4,3,0
+running,0,2,6,0,351,0,0,0,2,5,3,0
+cycling,0,5,0,0,0,611,0,3,2,20,5,0
+nordic walking,0,5,1,147,0,0,550,1,2,3,8,0
+ascending stairs,0,0,12,0,1,1,0,415,5,5,4,0
+descending stairs,0,2,11,0,1,2,0,8,361,4,4,0
+vacuum cleaning,0,2,8,1,0,0,0,8,0,642,29,0
+ironing,0,5,19,0,0,0,0,0,0,33,855,0
+rope jumping,0,1,0,0,0,0,0,0,2,2,5,151
