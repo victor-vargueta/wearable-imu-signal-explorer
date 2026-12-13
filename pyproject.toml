@@ -7,7 +7,7 @@ name = "imu-explorer"
 version = "0.1.0"
 description = "From-scratch peak detection and stride segmentation for wearable IMU signals (PAMAP2)."
 requires-python = ">=3.9"
-dependencies = ["numpy", "pandas"]
+dependencies = ["numpy", "pandas", "scikit-learn"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
