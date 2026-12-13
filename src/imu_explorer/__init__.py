@@ -13,6 +13,8 @@ from .strides import (
     stride_summary,
 )
 from .features import FEATURE_NAMES, N_FEATURES, build_feature_frame, build_features, feature_names
+from .dataset import build_dataset, build_subject_arrays, subject_id_from_path
+from .sweep import height_sweep
 
 __version__ = "0.1.0"
 
@@ -36,4 +38,8 @@ __all__ = [
     "build_feature_frame",
     "build_features",
     "feature_names",
+    "build_dataset",
+    "build_subject_arrays",
+    "subject_id_from_path",
+    "height_sweep",
 ]
