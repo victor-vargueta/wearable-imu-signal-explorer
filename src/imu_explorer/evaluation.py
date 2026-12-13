@@ -183,7 +183,7 @@ def confusion_frame(y, y_pred):
 def per_class_frame(y, y_pred):
     """Return precision, recall, f1 and support for each of the 12 activities."""
     precision, recall, f1, support = precision_recall_fscore_support(
-        y, y_pred, labels=list(ACTIVITY_LABELS), zero_division=0
+        y, y_pred, labels=list(ACTIVITY_LABELS), average=None, zero_division=0
     )
     names = [ACTIVITY_NAMES[label] for label in ACTIVITY_LABELS]
     return pd.DataFrame(
